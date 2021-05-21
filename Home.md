@@ -1,1 +1,1 @@
-Welcome to the ruby-rspec wiki!
+In this wiki you will find content about TDD, tests and rspec.
