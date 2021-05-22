@@ -60,7 +60,7 @@ end
 
 
 ### xit
-Use xit to skip pending tests
+Use xit to skip pending tests.
 
 ```
 xit 'with negative numbers' do
@@ -69,3 +69,27 @@ xit 'with negative numbers' do
 end
 ```
 
+### subject
+
+Use subject when you have multiple tests to the same subject. If you are using the class tested in describe. the subject will be the class itself. 
+
+#### The Class
+```
+class Calculator
+  def sum(x, y)
+    x + y
+  end
+end
+```
+
+#### The Test
+```
+describe Calculator do
+  context '#sum' do
+    it 'with positive numbers' do
+      sum = subject.sum(9, 10)
+      expect(sum).to eq(19)
+    end
+  end
+end
+```
