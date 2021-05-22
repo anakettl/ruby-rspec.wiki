@@ -71,7 +71,7 @@ end
 
 ### subject
 
-Use subject when you have multiple tests to the same subject. If you are using the class tested in describe. The subject will be the class itself. 
+Use subject when you have multiple tests to the same subject. If you are using the class tested in describe. The subject will be the class itself. This is an implicit subject
 
 #### The Class
 ```
@@ -94,7 +94,7 @@ describe Calculator do
 end
 ```
 
-You can also specify the subject and renamed
+You can also specify the subject and renamed. This is an explicit subject
 
 ```
 subject(:hero) { Hero.first }
