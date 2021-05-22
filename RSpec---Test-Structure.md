@@ -71,7 +71,7 @@ end
 
 ### subject
 
-Use subject when you have multiple tests to the same subject. If you are using the class tested in describe. the subject will be the class itself. 
+Use subject when you have multiple tests to the same subject. If you are using the class tested in describe. The subject will be the class itself. 
 
 #### The Class
 ```
@@ -91,5 +91,14 @@ describe Calculator do
       expect(sum).to eq(19)
     end
   end
+end
+```
+
+You can also specify the subject and renamed
+
+```
+subject(:hero) { Hero.first }
+it "carries a sword" do
+  expect(hero.equipment).to include "sword"
 end
 ```
